@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: ttps://greatmesa.github.io/sitemap.xml
+Sitemap: https://greatmesa.github.io/sitemap.xml
