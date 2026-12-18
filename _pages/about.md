@@ -29,4 +29,4 @@ latest_posts:
 
 I'm Chinedu Okpala, a second-year Electrical Engineering student at the University of Florida focused on power electronics and electric machines.
 
-Most of myexperience is in PCB design, whether it is desinging simple LED driver boards, or high-power 3-phase motor boards, or even simple christmas ornaments.
+Most of my experience is in PCB design, whether it is designing simple LED driver boards, or high-power 3-phase motor boards, or even simple christmas ornaments.
